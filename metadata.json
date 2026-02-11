@@ -1,0 +1,8 @@
+{
+  "name": "MNFP - Business Ecosystem",
+  "description": "A high-end, multi-feature business application featuring an AI-powered marketplace, social feed, and smart customer assistance driven by Gemini 3.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
